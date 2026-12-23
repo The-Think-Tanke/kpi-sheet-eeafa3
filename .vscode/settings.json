@@ -1,0 +1,18 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "files.autoSave": "onFocusChange",
+  "mcp": {
+    "servers": {
+      "data-bridge": {
+        "command": "node",
+        "args": ["./tools/mcp-server.js"],
+        "env": {
+        "REQUEST_ID": "4ac7105c-0be3-488e-b2f9-56f2e1fa7770",
+        "EXAMPLE_KEY": "changeme",
+        "DATABASE_URL": "postgres://app_svc_22fdf0c9:Ev4c1JKTwQmSP0O_jTFkDCxe24gpcZ25@db.axolotll.com:5432/app"
+        }
+      }
+    }
+  }
+}
